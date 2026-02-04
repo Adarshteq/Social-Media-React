@@ -40,3 +40,23 @@ Social-Media-React/
 ├── package.json
 └── README.md
 ```
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/Adarshteq/Social-Media-React.git
+   ```
+2. Navigate to the project directory
+   ```
+   cd Social-Media-React
+   ```
+3. Install dependencies
+   ```
+   npm install
+   ```
+4. Start the development server
+   ```
+   npm start
+   ```
+
